@@ -1,0 +1,53 @@
+﻿Guild Battle Analysis
+- Total Player Damage: 6,530,461,230
+- Total Building Damage: 645,344,545
+- Total Healing: 4,488,867,319
+- Total Damage Taken: 5,266,151,124
+- Total Assists: 17,765
+- Total Incapacitated: 0
+- Total Burns: 624
+**Top10 Player Damage**
+-  () 258,910,150; Assists 104; Incap 0; Burn 0
+-  () 218,956,642; Assists 226; Incap 0; Burn 0
+-  () 211,402,291; Assists 210; Incap 0; Burn 0
+-  () 198,240,430; Assists 224; Incap 0; Burn 0
+-  () 192,379,204; Assists 269; Incap 0; Burn 0
+-  () 189,683,692; Assists 169; Incap 0; Burn 67
+-  () 177,049,099; Assists 230; Incap 0; Burn 0
+-  () 172,741,394; Assists 237; Incap 0; Burn 0
+-  () 167,729,223; Assists 140; Incap 0; Burn 0
+-  () 162,638,475; Assists 161; Incap 0; Burn 0
+**Top5 Building Damage**
+-  () 55,569,584
+-  () 46,148,508
+-  () 43,236,396
+-  () 35,244,525
+-  () 33,313,242
+**Top5 Healing**
+-  () 261,925,548; Assists 279; Revive 0
+-  () 219,084,583; Assists 89; Revive 0
+-  () 206,142,416; Assists 300; Revive 0
+-  () 204,310,232; Assists 304; Revive 0
+-  () 202,407,002; Assists 373; Revive 0
+**Top5 Assists**
+-  () 451
+-  () 424
+-  () 411
+-  () 405
+-  () 379
+**By Class**
+- : Count 122, PlayerDamage 6,530,461,230, BuildingDamage 645,344,545, Healing 4,488,867,319, Assists 17,765, Burns 624
+**Roles & Contributions**
+- Longyin: AoE/pressure core; sustain window via positioning and survival
+- Jiuling: Burn to enforce respawn; coordinate with kill windows
+- Chaoguang: Clear-spring like save + objective push
+- Suimeng/Xuanji: burst picks; open and convert windows
+- Tieyi: tower tank and soak; disrupt and anchor
+- Suwen: healing and revive hub; maintain uptime
+**Improvements**
+- Weak tower tank presence: add Tieyi or increase soak share
+- Pick conversion low: Suimeng/Xuanji kill share low; optimize burst windows
+- Healing coverage low: Suwen healing vs damage taken mismatch
+- Jiuling burn utilization low: increase opponent downtime suppression
+- Chaoguang save contribution low: optimize clear-spring timing
+- Objective push weak: building damage share low; strengthen offense+bodyguard link
